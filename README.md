@@ -2,8 +2,8 @@
 
 **广播剧做好了，画面也该有了。**
 
-[![GitHub stars](https://img.shields.io/github/stars/apan0224/guizang-audio-drama-skill-refined?style=flat-square)](https://github.com/apan0224/guizang-audio-drama-skill-refined/stargazers)
-[![License](https://img.shields.io/github/license/apan0224/guizang-audio-drama-skill-refined?style=flat-square)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/apan0224/guizang-skill?style=flat-square)](https://github.com/apan0224/guizang-skill/stargazers)
+[![License](https://img.shields.io/github/license/apan0224/guizang-skill?style=flat-square)](LICENSE)
 ![Agent Skill](https://img.shields.io/badge/Agent-Skill-252525?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude-Code-D97757?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-supported-252525?style=flat-square)
@@ -27,7 +27,7 @@
 在终端安装：
 
 ```bash
-npx skills add https://github.com/apan0224/guizang-audio-drama-skill-refined --skill guizang-audio-drama-skill
+npx skills add https://github.com/apan0224/guizang-skill --skill guizang-audio-drama-skill
 ```
 
 然后对支持 skill 的 AI 工具说：
@@ -40,7 +40,7 @@ npx skills add https://github.com/apan0224/guizang-audio-drama-skill-refined --s
 
 也可以直接把仓库地址发给它：
 
-> 帮我安装这个 skill：https://github.com/apan0224/guizang-audio-drama-skill-refined ，然后用它给我这段广播剧做视频。
+> 帮我安装这个 skill：https://github.com/apan0224/guizang-skill ，然后用它给我这段广播剧做视频。
 
 首次使用会检查 Node.js、FFmpeg、Python（Pillow）、whisper、HyperFrames 和即梦 CLI。缺即梦 CLI 时，会先说明来源（即梦官方安装脚本）和安装位置，经你同意再装；登录走即梦官方授权页。
 
@@ -135,7 +135,7 @@ skill 里带了一个比价脚本，会用你账号的实时报价重新算一�
 ### 用 skills CLI 安装
 
 ```bash
-npx skills add https://github.com/apan0224/guizang-audio-drama-skill-refined --skill guizang-audio-drama-skill
+npx skills add https://github.com/apan0224/guizang-skill --skill guizang-audio-drama-skill
 ```
 
 ### 手动安装
@@ -144,7 +144,7 @@ npx skills add https://github.com/apan0224/guizang-audio-drama-skill-refined --s
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/apan0224/guizang-audio-drama-skill-refined.git \
+git clone https://github.com/apan0224/guizang-skill.git \
   ~/.agents/skills/guizang-audio-drama-skill
 ```
 
@@ -152,7 +152,7 @@ git clone https://github.com/apan0224/guizang-audio-drama-skill-refined.git \
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/apan0224/guizang-audio-drama-skill-refined.git \
+git clone https://github.com/apan0224/guizang-skill.git \
   ~/.claude/skills/guizang-audio-drama-skill
 ```
 
@@ -160,7 +160,7 @@ git clone https://github.com/apan0224/guizang-audio-drama-skill-refined.git \
 
 ```bash
 mkdir -p ~/.config/devin/skills
-git clone https://github.com/apan0224/guizang-audio-drama-skill-refined.git \
+git clone https://github.com/apan0224/guizang-skill.git \
   ~/.config/devin/skills/guizang-audio-drama-skill
 ```
 
@@ -225,7 +225,7 @@ python3 -m unittest discover -s tests
 
 ## 反馈与改进
 
-欢迎在 [Issues](https://github.com/apan0224/guizang-audio-drama-skill-refined/issues) 分享作品、问题和改进建议。反馈时最好带上使用的 AI 工具、画风、失败的阶段，以及脱敏后的日志或画面。
+欢迎在 [Issues](https://github.com/apan0224/guizang-skill/issues) 分享作品、问题和改进建议。反馈时最好带上使用的 AI 工具、画风、失败的阶段，以及脱敏后的日志或画面。
 
 如果你还想让 AI 做软件宣传片，可以看看 [歸藏 product video skill](https://github.com/op7418/guizang-product-video-skill)。
 
